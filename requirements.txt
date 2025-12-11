@@ -1,0 +1,48 @@
+# Core AI/ML Libraries
+torch>=2.0.0
+ultralytics>=8.0.0
+transformers>=4.30.0
+langchain>=0.1.0
+langchain-community>=0.0.20
+
+# Web Framework
+fastapi>=0.100.0
+uvicorn>=0.20.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=9.5.0
+scikit-image>=0.20.0
+
+# Metrics and Quality Assessment
+lpips>=0.1.4                    # For perceptual image quality metrics
+torchmetrics>=1.0.0            # For comprehensive metrics calculation
+nltk>=3.8.0                    # For BLEU score calculation
+rouge-score>=0.1.2             # For ROUGE-L score calculation
+
+# Database
+# Note: sqlite3 is built into Python, no need to install separately
+
+# Performance Monitoring and System Metrics
+psutil>=5.9.0                   # For system resource monitoring
+tqdm>=4.65.0                   # For progress bars in metrics calculation
+matplotlib>=3.6.0              # For metrics visualization (optional)
+
+# Additional Dependencies
+numpy>=1.24.0
+requests>=2.28.0
+python-multipart>=0.0.6  # For FastAPI file uploads
+pydantic>=2.0.0
+pytest>=7.0.0  # For testing
+
+# Optional: For DICOM support in medical imaging
+pydicom>=2.4.0
+
+# For logging and configuration
+python-dotenv>=1.0.0
+
+# Streamlit Frontend
+streamlit>=1.28.0              # Main Streamlit framework
+plotly>=5.17.0                 # Interactive charts and visualizations
+pandas>=2.0.0                  # Data manipulation for dashboards
+reportlab>=4.0.0               # PDF generation (already used in backend)

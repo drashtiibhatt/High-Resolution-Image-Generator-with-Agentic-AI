@@ -1,0 +1,214 @@
+# ============================================
+# Python SGP 7 - Image Enhancement System
+# .gitignore - Version Control Exclusions
+# ============================================
+
+# ===== LARGE FILES (Storage Issue Fix) =====
+# Database files - Regeneratable
+*.db
+*.sqlite
+*.sqlite3
+image_enhancement.db
+
+# Model weights - Can be downloaded
+*.pt
+*.pth
+*.ckpt
+*.weights
+yolov8n.pt
+
+# Generated outputs - Not source code
+outputs/
+reports/
+logs/
+
+# ===== PYTHON ARTIFACTS =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# ===== VIRTUAL ENVIRONMENTS =====
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+pythonenv*/
+
+# ===== ENVIRONMENT & SECRETS =====
+# CRITICAL: Never commit .env files with secrets
+.env
+.env.local
+.env.*.local
+
+# Keep template for reference
+!.env.template
+
+# ===== IDE & EDITOR FILES =====
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ===== TESTING =====
+# Pytest
+.pytest_cache/
+.cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Test outputs
+test_outputs/
+test_results/
+enhanced_test.png
+original_test.png
+
+# ===== JUPYTER NOTEBOOKS =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== TEMPORARY FILES =====
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== LARGE DATA FILES =====
+# Large images (test outputs)
+*.png.large
+*.jpg.large
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# ===== STREAMLIT SPECIFIC =====
+# Streamlit cache
+.streamlit/cache/
+
+# Keep config
+!.streamlit/config.toml
+
+# ===== ML/AI SPECIFIC =====
+# Cached models and data
+.cache/
+cache/
+*.cache
+
+# Training checkpoints
+checkpoints/
+*.checkpoint
+
+# Dataset downloads (if not part of repo)
+# Uncomment if datasets are downloaded externally
+# datasets/downloads/
+
+# ===== BUILD ARTIFACTS =====
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===== DOCUMENTATION BUILD =====
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# ===== PROFILING =====
+*.prof
+*.lprof
+
+# ===== MYPY =====
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ===== CELERY =====
+celerybeat-schedule
+celerybeat.pid
+
+# ===== SPYDER =====
+.spyderproject
+.spyproject
+
+# ===== ROPE =====
+.ropeproject
+
+# ===== MKDOCS =====
+site/
+
+# ===== PACKAGE MANAGER LOCKS (OPTIONAL) =====
+# Uncomment if you want to ignore lock files
+# poetry.lock
+# Pipfile.lock
+
+# ===== CUSTOM EXCLUSIONS =====
+# Add project-specific exclusions below
+# Example: large_files/
+# Example: experimental/
+
+# End of .gitignore
